@@ -46,7 +46,7 @@ Minha base é **Python** e **programação orientada a objetos**. O resto eu ven
 | **404: um quiz computado!** | Quiz de pegadinhas no estilo Gênio Quiz | Bitsy, HTML |
 | [**Amalfi Club**](https://amalficlub.lojavirtualnuvem.com.br) | Marca de moda inspirada em luxo mediterrâneo e vida de praia | Identidade, lookbook, moda |
 
-👉 Veja tudo com mais detalhe no meu **[site de portfólio](https://gabrielsalestech.github.io/portfolio)** ([repositório](https://github.com/gabrielsalestech/portfolio)).
+👉 Veja tudo com mais detalhe no meu **[site de portfólio]([https://gabrielsalestech.github.io/portfolio](https://lgabrielsales.netlify.app))** ([repositório](https://github.com/gabrielsalestech/portfolio)).
 
 ## 📫 Contato
 
