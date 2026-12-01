@@ -51,6 +51,7 @@ Minha base é **Python** e **programação orientada a objetos**. O resto eu ven
 - 📧 [gabrielsales.tech@gmail.com](mailto:gabrielsales.tech@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/luciano-gabriel-sales-78587a3a2/)
 - 📸 [Instagram](https://www.instagram.com/gabriel.osales)
+- Acesse meu portfólio!(https://lgabrielsales.netlify.app)
 
 ---
 
